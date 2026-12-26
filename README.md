@@ -40,6 +40,6 @@ All in [`Assets/Scripts`](Porsiak/Assets/Scripts):
 
 ## Credits
 
-Academic project by [Cristian Habana](https://github.com/elhabana) and Mario Marquina.
+Academic project by [@elhabana](https://github.com/elhabana) and [@marqu3na](https://github.com/marqu3na).
 
 Music: "Night Shade" by AdhesiveWombat.

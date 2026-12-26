@@ -6,8 +6,6 @@
 
 **[Watch the gameplay](https://vimeo.com/1165044149)** · [Project page on The Rookies](https://www.therookies.co/projects/95465)
 
-> The latest version of the game is in the [`dev`](https://github.com/elhabana/FINGERRUN_REPO/tree/dev) branch.
-
 ## What it does
 
 - **Endless run:** cows, birds and fences appear at random intervals, and the game keeps getting faster.
@@ -24,19 +22,19 @@
 
 ## Code
 
-All in [`Assets/Scripts`](https://github.com/elhabana/FINGERRUN_REPO/tree/dev/Porsiak/Assets/Scripts):
+All in [`Assets/Scripts`](Porsiak/Assets/Scripts):
 
 | Script | Role |
 |---|---|
-| [`GameManager`](https://github.com/elhabana/FINGERRUN_REPO/blob/dev/Porsiak/Assets/Scripts/GameManager.cs) | Score, speed, music and sky colour |
-| [`Player`](https://github.com/elhabana/FINGERRUN_REPO/blob/dev/Porsiak/Assets/Scripts/Player/Player.cs) | Jump, animations and collisions |
-| [`Spawner`](https://github.com/elhabana/FINGERRUN_REPO/blob/dev/Porsiak/Assets/Scripts/Obstacles/Spawner.cs) | Random obstacles |
-| [`Ranking Manager`](https://github.com/elhabana/FINGERRUN_REPO/blob/dev/Porsiak/Assets/Scripts/Highscore/Ranking%20Manager.cs) | Saved top ten |
-| [`MenuSystem`](https://github.com/elhabana/FINGERRUN_REPO/blob/dev/Porsiak/Assets/Scripts/MenuScripts/MenuSystem.cs) | Menus, pause and restart |
+| [`GameManager`](Porsiak/Assets/Scripts/GameManager.cs) | Score, speed, music and sky colour |
+| [`Player`](Porsiak/Assets/Scripts/Player/Player.cs) | Jump, animations and collisions |
+| [`Spawner`](Porsiak/Assets/Scripts/Obstacles/Spawner.cs) | Random obstacles |
+| [`Ranking Manager`](Porsiak/Assets/Scripts/Highscore/Ranking%20Manager.cs) | Saved top ten |
+| [`MenuSystem`](Porsiak/Assets/Scripts/MenuScripts/MenuSystem.cs) | Menus, pause and restart |
 
 ## Open the project
 
-1. Clone the `dev` branch: `git clone -b dev https://github.com/elhabana/FINGERRUN_REPO.git`
+1. Clone the repository: `git clone https://github.com/elhabana/FINGERRUN_REPO.git`
 2. Open the `Porsiak` folder with Unity **6000.2.10f1**.
 3. Open `Assets/Scenes/GAMESCENE.unity` and press Play.
 
